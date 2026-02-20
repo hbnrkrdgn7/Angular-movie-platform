@@ -1,0 +1,165 @@
+.discover-container {
+    padding: 50px;
+    background: linear-gradient(135deg, #0f1115, #181c25);
+    min-height: 100vh;
+    color: white;
+}
+
+.page-title {
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.filter-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 40px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group label {
+    font-size: 12px;
+    margin-bottom: 6px;
+    opacity: 0.7;
+}
+
+select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: none;
+    background: #1f2430;
+    color: white;
+    transition: 0.3s;
+}
+
+select:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #e50914;
+}
+
+.reset-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.reset-btn {
+    background: #e50914;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: #ff1f2f;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.poster-wrapper {
+    position: relative;
+}
+
+.poster-wrapper img {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.fav-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.fav-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+    color: white;
+}
+
+.icon.filled {
+    color: #e50914;
+}
+
+.movie-info {
+    margin-top: 10px;
+}
+
+.movie-info h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.movie-info span {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.apply-btn {
+    background: linear-gradient(135deg, #1f2430, #2a3040);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.apply-btn:hover {
+    background: linear-gradient(135deg, #2a3040, #343b4f);
+    box-shadow: 0 0 0 2px #e50914;
+}
+
+.empty-state {
+    text-align: center;
+    margin: 40px 0;
+    padding: 30px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 16px;
+}

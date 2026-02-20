@@ -1,0 +1,40 @@
+<div class="navbar">
+
+    <div class="logo">
+        🎬 <span>{{ 'navbartitle' | t }}</span>
+    </div>
+
+    <div class="nav-buttons">
+
+        <button routerLink="/">
+            🏠 {{ 'home' | t }}
+        </button>
+
+        <button routerLink="/search">
+            🔎 {{ 'search' | t }}
+        </button>
+
+        <button routerLink="/discover">
+            🧭 {{ 'discover' | t }}
+        </button>
+
+        <button routerLink="/favorites">
+            ❤️ {{ 'favorites' | t }}
+        </button>
+
+    </div>
+
+    <div class="lang-wrapper">
+
+        <button class="lang-btn" (click)="toggleLangMenu()">🌍</button>
+
+        @if (showLangMenu) {
+        <div class="lang-menu">
+            <div (click)="setLang('tr-TR')">TR Türkçe</div>
+            <div (click)="setLang('en-US')">EN English</div>
+        </div>
+        }
+
+    </div>
+
+</div>

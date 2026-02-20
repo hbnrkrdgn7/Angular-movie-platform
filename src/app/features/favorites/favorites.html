@@ -1,0 +1,40 @@
+<div class="favorites-page">
+
+    <h1 class="page-title">❤️ {{ 'myfavorites' | t }}</h1>
+
+    @if (favorites$ | async; as movies) {
+
+    <div class="movie-grid">
+
+        @for (movie of movies; track movie.id) {
+
+        <div class="movie-card" (click)="goToDetail(movie)">
+
+            <div class="poster-wrapper">
+
+                <img [src]="movie.poster_path | poster">
+
+                <button class="fav-btn" type="button" (click)="toggleFavorite(movie, $event)">
+                    <svg viewBox="0 0 24 24" class="icon filled">
+                        <path
+                            d="M12 21s-7-4.35-9.33-8.28C.6 9.3 2.1 6 5.6 6c1.9 0 3.2 1 4.4 2.3C11.2 7 12.5 6 14.4 6c3.5 0 5 3.3 2.93 6.72C19 16.65 12 21z"
+                            fill="currentColor" />
+                    </svg>
+                </button>
+
+            </div>
+
+            <div class="movie-info">
+                <h3>{{ movie.title }}</h3>
+                <span>⭐ {{ movie.vote_average }}</span>
+            </div>
+
+        </div>
+
+        }
+
+    </div>
+
+    }
+
+</div>
